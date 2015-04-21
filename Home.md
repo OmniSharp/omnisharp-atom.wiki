@@ -18,7 +18,7 @@ Riding on the coat-tails of others, the omnisharp-atom package depends on the fo
 
 You're probably a developer, so of course you want the latest shiny ;)
 
-1. You'll need to git clone omnisharp-atom repository *master* (branch) to your `~\.atom\packages` (or `c:\Users\<username>\.atom\packages` on Windows) folder.
+1. You'll need to git clone omnisharp-atom repository *master* (branch) to your `~/.atom/packages` (or `c:\Users\<username>\.atom\packages` on Windows) folder.
 2. Once you've cloned it, navigate to the omnisharp-atom folder now within packages using your favourite terminal/command prompt.
 3. Run the following command: `npm install`.
 4. If you're having any issues, ensure you've got the latest version of npm installed. [See the Installing Node.js and updating npm guide](https://docs.npmjs.com/getting-started/installing-node).
