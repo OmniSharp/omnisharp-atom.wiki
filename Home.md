@@ -2,11 +2,11 @@
 
 The OmniSharp Atom package is part of a family many [OmniSharp](http://www.omnisharp.net/) based editor plugins, so in that sense we ride on the coat-tails of many others.
 
-As of v0.2.1, we run against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server).
+v0.3.0 has been released, which runs against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server and supports ASP.NET v5.
 
-However, future releases will be run against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server.
+v0.2.1, was the last version that ran against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server). Keep in mind that version is no longer supported and will show a lot of Atom API deprecation warnings.
 
-In addition to that, the current released version of OmniSharp Atom was built using CoffeeScript, but soon will be migrating the bulk of the CoffeeScript code to TypeScript (there's a pull request for it already waiting to be merged). Our plan is to release a 0.2.2 version with omnisharp-roslyn support, then merge the TypeScript code into master. 
+OmniSharp Atom has been built using CoffeeScript, but soon will be migrating the bulk of the CoffeeScript code to TypeScript (there's a pull request for it already waiting to be merged). 
 
 ## Prerequisite packages
 
@@ -38,7 +38,9 @@ While our goal is for OmniSharp Atom to run smoothly across all platforms Atom s
 * Open the root of your solution within Atom
 * Pressing CTRL+ALT+o to starts the OmniSharp server
 * When the flame icon in the bottom left corner turns green, the server has started!
+* You can also make use of the Atom Command Palette by invoking the keyboard shortcut `CMD+SHIFT+P` on OS X or `CTRL+SHIFT+P` on Windows/Linux.
 
+![Atom Command Palette showing OmniSharp commands](http://i.imgur.com/FSz96DB.png)
 
 ## See a missing feature, or a bug?
 
