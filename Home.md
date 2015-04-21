@@ -10,7 +10,7 @@ In addition to that, the current released version of OmniSharp Atom was built us
 
 ## Prerequisite packages
 
-Riding on the coat-tails of others, the omnisharp-atom depends on the following packages being installed
+Riding on the coat-tails of others, the omnisharp-atom package depends on the following packages being installed
 * [autocomplete-plus](https://atom.io/packages/autocomplete-plus)
 * [linter](https://atom.io/packages/linter)
 
