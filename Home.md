@@ -1,6 +1,6 @@
 # Welcome to the OmniSharp Atom wiki!
 
-The OmniSharp Atom package is part of a family many OmniSharp editor plugins, so in that sense we ride on the coat-tails of many others.
+The OmniSharp Atom package is part of a family many [OmniSharp](http://www.omnisharp.net/) based editor plugins, so in that sense we ride on the coat-tails of many others.
 
 As of v0.2.1, we run against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server).
 
