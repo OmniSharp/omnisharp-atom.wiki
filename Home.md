@@ -26,7 +26,7 @@ You're probably a developer, so of course you want the latest shiny ;)
 
 ## Supported operating systems
 
-While our goal is for OmniSharp Atom to run smoothly across all platforms Atom supports, there will always be cases where something breaks. 
+While our goal is for OmniSharp Atom to run smoothly across all platforms Atom supports (Mac OS X, Windows, Linux), there will always be cases where something breaks. 
 
 ## See a missing feature, or a bug?
 
