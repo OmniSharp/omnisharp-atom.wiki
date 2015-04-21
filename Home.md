@@ -6,7 +6,7 @@ As of v0.2.1, we run against [OmniSharp Server](https://github.com/OmniSharp/omn
 
 However, future releases will be run against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server.
 
-In addition to that, the current released version of OmniSharp Atom was built using CoffeeScript, but soon we will be migrating the bulk of the CoffeeScript code to TypeScript (There's a pull request for it already).  
+In addition to that, the current released version of OmniSharp Atom was built using CoffeeScript, but soon will be migrating the bulk of the CoffeeScript code to TypeScript (there's a pull request for it already waiting to be merged). Our plan is to release a 0.2.2 version with omnisharp-roslyn support, then merge the TypeScript code into master. 
 
 ## Prerequisite packages
 
@@ -14,13 +14,18 @@ Riding on the coat-tails of others, the omnisharp-atom package depends on the fo
 * [autocomplete-plus](https://atom.io/packages/autocomplete-plus)
 * [linter](https://atom.io/packages/linter)
 
+## Runtime prerequisites
+
+Please ensure you've got Mono 3.4.1 or later installed if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
+Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository.
+
 ## Want to use the bleeding edge version of OmniSharp Atom and can't wait for a new release?
 
 You're probably a developer, so of course you want the latest shiny ;)
 
 1. You'll need to git clone omnisharp-atom repository *master* (branch) to your `~/.atom/packages` (or `c:\Users\<username>\.atom\packages` on Windows) folder.
 2. Once you've cloned it, navigate to the omnisharp-atom folder now within packages using your favourite terminal/command prompt.
-3. Run the following command: `npm install`.
+3. Run the following command: `npm install`. This will pull in all the dependent packages.
 4. If you're having any issues, ensure you've got the latest version of npm installed. [See the Installing Node.js and updating npm guide](https://docs.npmjs.com/getting-started/installing-node).
 5. If you're still having issues, jump into the omnisharp chat room (mentioned below).
 
