@@ -1,0 +1,37 @@
+# Welcome to the OmniSharp Atom wiki!
+
+The OmniSharp Atom package is part of a family many OmniSharp editor plugins, so in that sense we ride on the coat-tails of many others.
+
+As of v0.2.1, we run against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server).
+
+However, future releases will be run against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server.
+
+In addition to that, the current released version of OmniSharp Atom was built using CoffeeScript, but soon we will be migrating the bulk of the CoffeeScript code to TypeScript (There's a pull request for it already).  
+
+## Prerequisite packages
+
+Riding on the coat-tails of others, the omnisharp-atom depends on the following packages being installed
+* [autocomplete-plus](https://atom.io/packages/autocomplete-plus)
+* [linter](https://atom.io/packages/linter)
+
+## Want to use the bleeding edge version of OmniSharp Atom and can't wait for a new release?
+
+You're probably a developer, so of course you want the latest shiny ;)
+
+1. You'll need to git clone omnisharp-atom repository *master* (branch) to your `~\.atom\packages` (or `c:\Users\<username>\.atom\packages` on Windows) folder.
+2. Once you've cloned it, navigate to the omnisharp-atom folder now within packages using your favourite terminal/command prompt.
+3. Run the following command: `npm install`.
+4. If you're having any issues, ensure you've got the latest version of npm installed. [See the Installing Node.js and updating npm guide](https://docs.npmjs.com/getting-started/installing-node).
+5. If you're still having issues, jump into the omnisharp chat room (mentioned below).
+
+## Supported operating systems
+
+While our goal is for OmniSharp Atom to run smoothly across all platforms Atom supports, there will always be cases where something breaks. 
+
+## See a missing feature, or a bug?
+
+Feel free to send a pull request to fix something or add a new feature, and someone will review it when they have time. We're an OSS project, staffed by volunteers doing this in our free time. So have patience :)
+
+## Want to chat with like minded OmniSharp individuals?
+
+Join us on jabbr for a chat - https://jabbr.net/#/rooms/omnisharp
