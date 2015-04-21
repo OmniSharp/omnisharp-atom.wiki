@@ -32,6 +32,12 @@ While our goal is for OmniSharp Atom to run smoothly across all platforms Atom s
 
 Feel free to send a pull request to fix something or add a new feature, and someone will review it when they have time. We're an OSS project, staffed by volunteers doing this in our free time. So have patience :)
 
+## Features
+
+The ultimate goal is to have available all (applicable/relevant) features exposed by OmniSharp Roslyn from OmniSharp Atom, a list of [which can be seen here](https://github.com/OmniSharp/omnisharp-roslyn/issues/29).
+
+Our list of actual implemented features is small (at this point in time), but will grow with active contributions. If you're comfortable, do have a poke at the code base and see if you can contribute.
+
 ## Want to chat with like minded OmniSharp individuals?
 
 Join us on jabbr for a chat - https://jabbr.net/#/rooms/omnisharp
