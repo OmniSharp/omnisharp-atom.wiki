@@ -36,7 +36,7 @@ While our goal is for OmniSharp Atom to run smoothly across all platforms Atom s
 ## How to use OmniSharp Atom?
 
 * Open the root of your solution within Atom
-* Pressing CTRL+ALT+o to starts the OmniSharp server
+* Pressing `CTRL+ALT+o` to starts the OmniSharp server
 * When the flame icon in the bottom left corner turns green, the server has started!
 * You can also make use of the Atom Command Palette by invoking the keyboard shortcut `CMD+SHIFT+P` on OS X or `CTRL+SHIFT+P` on Windows/Linux.
 
