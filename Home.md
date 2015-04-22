@@ -21,7 +21,7 @@ Please refer to the instructions detailed in the [aspnet/home](https://github.co
 
 ## Help me! I've never used Atom before
 
-The [Atom getting started guide](https://atom.io/docs/v0.194.0/getting-started-atom-basics) is a good starting point for you.
+The [Atom getting started guide](https://atom.io/docs/latest/getting-started-atom-basics) is a good starting point for you.
 
 Just a tip, to navigate to any file in the folder you've opened, just use `CMD+T` on OS X or `CTRL+T` on Windows/Linux. And to jump to any symbol (method/property) within a C# file use `CMD+R` on OS X or `CTRL+R` on Windows/Linux.
 
