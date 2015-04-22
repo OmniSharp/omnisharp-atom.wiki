@@ -6,7 +6,7 @@ v0.3.0 has been released, which runs against [OmniSharp Roslyn](https://github.c
 
 v0.2.1, was the last version that ran against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server). Keep in mind that version is no longer supported and will show a lot of Atom API deprecation warnings.
 
-OmniSharp Atom has been built using CoffeeScript, but soon will be migrating the bulk of the CoffeeScript code to TypeScript (there's a pull request for it already waiting to be merged). 
+OmniSharp Atom has been built using CoffeeScript, but soon will be migrating the bulk of the CoffeeScript code to [TypeScript](http://www.typescriptlang.org) (in fact, the code in the master branch has recently switched over to TypeScript!). 
 
 ## Prerequisite packages
 
@@ -50,7 +50,7 @@ Feel free to send a pull request to fix something or add a new feature, and some
 
 The ultimate goal is to have available all (applicable/relevant) features exposed by OmniSharp Roslyn from OmniSharp Atom, a list of [which can be seen here](https://github.com/OmniSharp/omnisharp-roslyn/issues/29).
 
-Our list of actual implemented features is small (at this point in time), but will grow with active contributions. If you're comfortable, do have a poke at the code base and see if you can contribute.
+Our list of actual implemented features is small (at this point in time), but will grow with active contributions. If you're comfortable, do have a poke at the code base and see if you can contribute. The current code in master is written mainly in TypeScript, so if you want to edit it, I'd strongly suggest installing the [TypeScript package](https://atom.io/packages/atom-typescript) for Atom.
 
 ### Diving into the code:
 * Features are kept in the `lib/omnisharp-atom/features` folder.
