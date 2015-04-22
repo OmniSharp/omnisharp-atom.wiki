@@ -19,6 +19,12 @@ Riding on the coat-tails of others, the omnisharp-atom package depends on the fo
 Please ensure you've got Mono 3.4.1 or later installed if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
 Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository.
 
+## Help me! I've never used Atom before
+
+The [Atom getting started guide](https://atom.io/docs/v0.194.0/getting-started-atom-basics) is a good starting point for you.
+
+Just a tip, to navigate to any file in the folder you've opened, just use `CMD+T` on OS X or `CTRL+T` on Windows/Linux. And to jump to any symbol (method/property) within a C# file use `CMD+R` on OS X or `CTRL+R` on Windows/Linux.
+
 ## Want to use the bleeding edge version of OmniSharp Atom and can't wait for a new release?
 
 You're probably a developer, so of course you want the latest shiny ;)
