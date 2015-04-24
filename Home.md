@@ -2,11 +2,9 @@
 
 The OmniSharp Atom package is part of a family many [OmniSharp](http://www.omnisharp.net/) based editor plugins, so in that sense we ride on the coat-tails of many others.
 
-v0.3.0 has been released, which runs against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server and supports ASP.NET v5.
+v0.4.0 has been released, which runs against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server and supports ASP.NET v5. The entire package has been rebuilt using [TypeScript](http://www.typescriptlang.org).
 
 v0.2.1, was the last version that ran against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server). Keep in mind that version is no longer supported and will show a lot of Atom API deprecation warnings.
-
-OmniSharp Atom has been built using CoffeeScript, but soon will be migrating the bulk of the CoffeeScript code to [TypeScript](http://www.typescriptlang.org) (in fact, the code in the master branch has recently switched over to TypeScript!). 
 
 ## Prerequisite packages
 
