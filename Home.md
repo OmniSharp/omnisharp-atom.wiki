@@ -17,7 +17,7 @@ Riding on the coat-tails of others, the omnisharp-atom package depends on the fo
 Please ensure you've got Mono 3.4.1 or later installed if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
 Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository.
 
-On Linux and OS X, you'll also need to have libuv installed (apt-get on linux, and homebrew on OS X).
+On Linux and OS X, you'll also need to have libuv installed (apt-get on linux, and homebrew on OS X). Do note that this is only a requirement for versions <= v0.4.0. Future versions will run against [stdio](https://github.com/OmniSharp/omnisharp-roslyn/pull/90) which removes this dependency.
 
 ## Help me! I've never used Atom before
 
