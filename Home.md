@@ -64,6 +64,14 @@ Our list of actual implemented features is small (at this point in time), but wi
 * If you'd like to add an item to the OmniSharp Atom menu (or context menu), this can be done by modifying `/menus/atom-sharper.cson`.
 * If you'd like to add a new keyboard shortcut, this can be done by modifying `keymaps/omnisharp-atom.cson`
 
+To load as a development package (in terminal/command prompt)
+1. apm develop <package-name>
+2. atom <package-path>
+3. atom -d    (this loads Atom in dev mode)
+
+To remove a dev package.
+1. apm delete --dev <package-name>
+
 ## Want to chat with like minded OmniSharp individuals?
 
 Join us on jabbr for a chat - https://jabbr.net/#/rooms/omnisharp
