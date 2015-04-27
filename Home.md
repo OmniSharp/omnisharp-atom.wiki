@@ -72,6 +72,10 @@ To load as a development package (in terminal/command prompt)
 To remove a dev package.
 1. apm delete --dev <package-name>
 
+### Want to explore the Atom API?
+
+They're available here: https://atom.io/docs/api/latest
+
 ## Want to chat with like minded OmniSharp individuals?
 
 Join us on jabbr for a chat - https://jabbr.net/#/rooms/omnisharp
