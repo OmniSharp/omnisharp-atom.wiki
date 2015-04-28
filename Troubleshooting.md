@@ -1,6 +1,6 @@
 #Troubleshooting your OmniSharp Atom install
 
-## Help, the OmniSharp is output window is showing 
+## Help, the OmniSharp output window is showing 
 `System.NotImplementedException: The requested feature is not implemented.`
 `    at kre.host.ServiceProviderLocator.set_ServiceProvider (IServiceProvider value) [0x00000] in <filename unknown>:0`
 `    at kre.host.Bootstrapper.Main (System.String[] args) [0x00000] in <filename unknown>:0`
