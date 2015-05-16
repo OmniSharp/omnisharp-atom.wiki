@@ -59,9 +59,10 @@ The ultimate goal is to have available all (applicable/relevant) features expose
 
 Our list of actual implemented features is small (at this point in time), but will grow with active contributions. If you're comfortable, do have a poke at the code base and see if you can contribute. The current code in master is written mainly in TypeScript, so if you want to edit it, I'd strongly suggest installing the [TypeScript package](https://atom.io/packages/atom-typescript) for Atom.
 
+We use another Omnisharp abstraction project to communicate with the server https://github.com/OmniSharp/omnisharp-node-client. New features will need to be implemented first in that project, then in this project.
+
 ### Diving into the code:
 * Features are kept in the `lib/omnisharp-atom/features` folder.
-* And a reference to the feature is kept in `lib/omni-sharp-server/omni.coffee`.
 * If you'd like to add an item to the OmniSharp Atom menu (or context menu), this can be done by modifying `/menus/atom-sharper.cson`.
 * If you'd like to add a new keyboard shortcut, this can be done by modifying `keymaps/omnisharp-atom.cson`
 
