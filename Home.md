@@ -2,7 +2,7 @@
 
 The OmniSharp Atom package is part of a family many [OmniSharp](http://www.omnisharp.net/) based editor plugins, so in that sense we ride on the coat-tails of many others.
 
-v0.4.X has been released, which runs against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server and supports ASP.NET v5. The entire package has been rebuilt using [TypeScript](http://www.typescriptlang.org).
+v0.6.X has been released, which runs against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server and supports ASP.NET v5. The entire package has been rebuilt using [TypeScript](http://www.typescriptlang.org).
 
 v0.2.1, was the last version that ran against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server). Keep in mind that version is no longer supported and will show a lot of Atom API deprecation warnings.
 
@@ -16,8 +16,8 @@ autocomplete-plus and linter packages are now automatically installed if they ar
 
 ## Runtime prerequisites
 
-Please ensure you've got Mono 3.4.1 or later installed if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
-Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository.
+Please ensure you've got Mono 3.4.1 or later installed (eg: 3.12) if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
+Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository. Note there may be issues when running with Mono 4.
 
 On Linux and OS X, you'll also need to have libuv installed (apt-get on linux, and homebrew on OS X). Do note that this is only a requirement for versions <= v0.4.0. Future versions will run against [stdio](https://github.com/OmniSharp/omnisharp-roslyn/pull/90) which removes this dependency.
 
