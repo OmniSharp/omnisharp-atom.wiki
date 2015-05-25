@@ -13,3 +13,6 @@
 - Ensure you're running at least Mono 3.4.1
 - Ensure you've got the correct version of Mono in your path.
 * Try running Atom directly from your terminal window. You can launch Atom from your terminal by typing `atom`.
+
+## OmniSharp Atom on Windows fails to update
+* If the Omnisharp-Roslyn server is running (you'll probably see one or more klr.exe processes in your task manager) and you notice that there are updates, you'll need to either kill all of the klr.exe processes, or simply completely exit Atom and run `apm update omniSharp-atom` from the command line.
