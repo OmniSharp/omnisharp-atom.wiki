@@ -19,8 +19,6 @@ autocomplete-plus and linter packages are now automatically installed if they ar
 Please ensure you've got [Mono](http://www.mono-project.com/) 4.0.1 or later installed if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
 Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository. 
 
-On Linux and OS X, you'll also need to have libuv installed (apt-get on linux, and homebrew on OS X). Do note that this is only a requirement for versions <= v0.4.0. Future versions will run against [stdio](https://github.com/OmniSharp/omnisharp-roslyn/pull/90) which removes this dependency.
-
 ## Help me! I've never used Atom before
 
 The [Atom getting started guide](https://atom.io/docs/latest/getting-started-atom-basics) is a good starting point for you.
