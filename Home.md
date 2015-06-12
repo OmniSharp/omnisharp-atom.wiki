@@ -2,7 +2,7 @@
 
 The OmniSharp Atom package is part of a family many [OmniSharp](http://www.omnisharp.net/) based editor plugins, so in that sense we ride on the coat-tails of many others.
 
-v0.6.X has been released, which runs against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server and supports ASP.NET v5. The entire package has been rebuilt using [TypeScript](http://www.typescriptlang.org).
+v0.14.X has been released, which runs against [OmniSharp Roslyn](https://github.com/OmniSharp/omnisharp-roslyn), which is the Roslyn based version of the server and supports ASP.NET v5. The entire package has been rebuilt using [TypeScript](http://www.typescriptlang.org).
 
 v0.2.1, was the last version that ran against [OmniSharp Server](https://github.com/OmniSharp/omnisharp-server). Keep in mind that version is no longer supported and will show a lot of Atom API deprecation warnings.
 
@@ -16,8 +16,8 @@ autocomplete-plus and linter packages are now automatically installed if they ar
 
 ## Runtime prerequisites
 
-Please ensure you've got Mono 3.4.1 or later installed (eg: 3.12) if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
-Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository. Note there may be issues when running with Mono 4.
+Please ensure you've got [Mono](http://www.mono-project.com/) 4.0.1 or later installed if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
+Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository. 
 
 On Linux and OS X, you'll also need to have libuv installed (apt-get on linux, and homebrew on OS X). Do note that this is only a requirement for versions <= v0.4.0. Future versions will run against [stdio](https://github.com/OmniSharp/omnisharp-roslyn/pull/90) which removes this dependency.
 
@@ -41,9 +41,9 @@ You're probably a developer, so of course you want the latest shiny ;)
 
 While our goal is for OmniSharp Atom to run smoothly across all platforms Atom supports (Mac OS X, Windows, Linux), there will always be cases where something breaks.
 
-## How to use OmniSharp Atom?
+## How do I use OmniSharp Atom?
 
-* Open the root of your solution within Atom
+* Open the root folder of your solution within Atom
 * When the flame icon in the bottom left corner turns green, the server has started!
 * You can also make use of the Atom Command Palette by invoking the keyboard shortcut `CMD+SHIFT+P` on OS X or `CTRL+SHIFT+P` on Windows/Linux.
 
