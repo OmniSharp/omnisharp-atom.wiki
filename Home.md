@@ -17,6 +17,8 @@ autocomplete-plus and linter packages are now automatically installed if they ar
 ## Runtime prerequisites
 
 Please ensure you've got [Mono](http://www.mono-project.com/) 4.0.1 or later installed if you're on OS X/Linux. Or .NET 4.5.1 on Windows.
+
+You will also need dnx version 1.0.0-beta4 to be installed.
 Please refer to the instructions detailed in the [aspnet/home](https://github.com/aspnet/home/#minimum-requirements) repository. 
 
 ## Help me! I've never used Atom before
