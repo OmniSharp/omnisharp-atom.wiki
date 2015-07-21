@@ -81,7 +81,7 @@ If you want to modify the server (C#) code, you'll need to do the following
 2. Set the OMNISHARP environment variable to /path/to/omnisharp-roslyn/scripts/Omnisharp (or Omnisharp.cmd if you are using Windows)
 3. Launch Atom (if you set the environment variable from the shell, then launch Atom from that same shell)
 
-![](images/launch-different-server.png)
+![](https://raw.githubusercontent.com/wiki/OmniSharp/omnisharp-atom/images/launch-different-server.png)
 
 4. If you need to debug the server, you'll need to use VS2015. Attach to the running DNX process.
 
