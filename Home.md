@@ -73,6 +73,15 @@ To load as a development package (in terminal/command prompt)
 To remove a dev package.
 1. apm delete --dev <package-name>
 
+#### Modifying the server
+
+If you want to modify the server (C#) code, you'll need to do the following
+
+1. Clone [omnisharp-roslyn](https://github.com/OmniSharp/omnisharp-roslyn) somewhere.
+2. Set the OMNISHARP environment variable to /path/to/omnisharp-roslyn/scripts/Omnisharp (or Omnisharp.cmd if you are using Windows)
+3. Launch Atom (if you set the environment variable from the shell, then launch Atom from that same shell)
+4. If you need to debug the server, you'll need to use VS2015. Attach to the running DNX process.
+
 ### Want to explore the Atom API?
 
 They're available here: https://atom.io/docs/api/latest
