@@ -96,4 +96,4 @@ They're available here: https://atom.io/docs/api/latest
 
 ## Want to chat with like minded OmniSharp individuals?
 
-Join us on jabbr for a chat - https://jabbr.net/#/rooms/omnisharp
+Join us on slack - https://goo.gl/Ovnqr1
