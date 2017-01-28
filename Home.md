@@ -71,11 +71,13 @@ We use another Omnisharp abstraction project to communicate with the server http
 * If you'd like to add a new keyboard shortcut, this can be done by modifying `keymaps/omnisharp-atom.cson`
 
 To load as a development package (in terminal/command prompt)
+
 1. apm develop <package-name>
 2. atom <package-path>
 3. atom -d    (this loads Atom in dev mode)
 
 To remove a dev package.
+
 1. apm delete --dev <package-name>
 
 #### Modifying the server
